@@ -1,3 +1,3 @@
 Welcome to the GPA-FHDO wiki!
 
-![image](https://github.com/menkueclab/GPA-FHDO/documentation/GPA PCB.jpg)
+![image](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/GPA%20PCB.jpg))
