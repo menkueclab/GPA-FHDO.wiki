@@ -4,4 +4,4 @@ Welcome to the GPA-FHDO wiki!
 
 ![image2](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/arduino%20shield.jpg)
 
-![image1](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
+![image3](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
