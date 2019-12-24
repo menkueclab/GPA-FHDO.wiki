@@ -86,7 +86,7 @@ A current step from 0 to 2 A was applied via an appropriate SPI command to the D
 The Rise-Time and Ripple was measured across the shunt-resistor on the PCB. 
 ![image7](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/rise%20time.jpg)
 
-Linearity was evaluated by reading current values from the ADC via SPI while applying a ramp on the DAC (see ramp function in the supplied Arduino sample code). 
+Linearity was evaluated by reading current values from the ADC via SPI while applying a ramp on the DAC (see ramp function in the supplied Arduino sample code). The analysis and image generation was done using [this](https://github.com/menkueclab/GPA-FHDO/blob/master/analyze_linearity.m) Matlab script.
 
 ![image4](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/INL%20LSB%202A.jpg)
 ![image5](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/INL%20LSB%206A.jpg)
