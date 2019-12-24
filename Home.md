@@ -58,6 +58,7 @@ We have tested the code on an Arduino MEGA. The program is controlled via Termin
 
 # Choosing the right filter-resistor values
 The push power op amp is connected in the following fashion:
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/power%20stage.png)
  
 Capacitor values C44 and C43 need to be adjusted to the inductance of the gradient coils used. For the test setup we used a load with 10 uH inductance and 500 milliohms resistance. The SPICE simulation indicated that a capacitor value of 1 nF is stable with enough margin. The simulated rise-time was about 35 us. 
 
@@ -69,16 +70,22 @@ Linearity (+-2A): INL 12 LSB which equals about 4.5 mA (= 0.075%)
 Linearity (+-6A): INL 30 LSB which equals about 11.5 mA (= 0.192%)  
 Ripple: none
 
-Conditions:
+Conditions and details:
 Coils used were the top and bottom x-gradients of the tabletop MRI plus their corresponding shields. The coils can be found here. 
 The total inductance of this coils were 10 uH, the resistance was 50 milliohms.
 The supply voltage was 15 V, the power supply used was a Rohde and Schwarz HMP4040.
 A current step from 0 to 2 A was applied via an appropriate SPI command to the DAC.
 The Rise-Time and Ripple was measured across the shunt-resistor on the PCB. 
+![image7](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/rise%20time.jpg)
 
 Linearity was evaluated by reading current values from the ADC via SPI while applying a ramp on the DAC (see ramp function in the supplied Arduino sample code). 
 
 ![image4](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/INL%20LSB%202A.jpg)
+![image5](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/INL%20LSB%206A.jpg)
+![image6](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/line%202A.jpg)
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/line%20zoom%202A.jpg)
+![image7](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/line%206A.jpg)
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/line%20zoom%206A.jpg)
 
 Calibration was performed over 33 points using first order lagrangian polynomials (linear interpolation). Using second order lagrangian polynomials would probably further improve linearity.
 
