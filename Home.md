@@ -1,5 +1,3 @@
-Welcome to the GPA-FHDO wiki!
-
 # General Overview
 The design of this Gradient Power Amplifier (GPA Dortmund) is based on a [GPA](https://tabletop.martinos.org/index.php/Hardware:GPA) designed by Jason Stockmann and others. Changes that have been made include: 
 * combining the single SPI interfaces into one SPI interface
