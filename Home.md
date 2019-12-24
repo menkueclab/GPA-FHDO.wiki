@@ -1,11 +1,6 @@
 # General Overview
-The design of this Gradient Power Amplifier (GPA Dortmund) is based on a [GPA](https://tabletop.martinos.org/index.php/Hardware:GPA) designed by Jason Stockmann and others. Changes that have been made include: 
-* combining the single SPI interfaces into one SPI interface
-* adding circuitry for current sensing
-* automatic calibration feature
-* uses only single supply
-* adding status output pins to check for overtempt of power OP amps
-* 4 gradient channels
+This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
+The power output stage of this design is based on a [GPA](https://tabletop.martinos.org/index.php/Hardware:GPA) designed by Jason Stockmann and others. 
 
 ![image1](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/GPA%20PCB.jpg)
 
