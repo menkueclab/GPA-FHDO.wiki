@@ -51,13 +51,15 @@ We have tested the code on an Arduino MEGA. The program is controlled via Termin
 | c[x] |	changes active channel to ‘x’. x can be a number between 1 and 4. Example “c4” sets active channel to 4. |
 | s[x] |	sets the output current of the active channel to x. x can be only a single digit signed integer number. Example “s-2” sets the active channel current to -2 A. |
 
-# Choosing the right filter-resistor values
+# Adapting the resistor and capacitor values
 The push power op amp is connected in the following fashion:
 ![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/power%20stage.png)
  
 Capacitor values C44 and C43 need to be adjusted to the inductance of the gradient coils used. For the test setup we used a load with 10 uH inductance and 500 milliohms resistance. The SPICE simulation indicated that a capacitor value of 1 nF is stable with enough margin. The simulated rise-time was about 35 us. 
 
 ![image3](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
+
+The current resistor configuration allows for a maximum current of 6 A. If more current is needed, the Resistors R41 and R44 can be changed to 2 Kohms to allow a max current of 10 A. Setting the range to 10 A when only max 5 A is required will lose some resolution, therefore the default setting is for max 6.2 A which is enough for most applications.
 
 # Automatic calibration using the Arduino code
 1. Connect the GPA to power supply, Arduino and gradient coil (or dummy load)
