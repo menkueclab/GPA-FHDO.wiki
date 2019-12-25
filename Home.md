@@ -59,7 +59,9 @@ Capacitor values C44 and C43 need to be adjusted to the inductance of the gradie
 
 ![image3](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
 
-The current resistor configuration allows for a maximum current of 6 A. If more current is needed, the Resistors R41 and R44 can be changed to 2 Kohms to allow a max current of 10 A. Setting the range to 10 A when only max 5 A is required will lose some resolution, therefore the default setting is for max 6.2 A which is enough for most applications.
+The current resistor configuration allows for a maximum current of 6 A. If more current is needed, the Resistors R41 and R44 can be changed to 2 KOhms to allow a max current of 10 A. Setting the range to 10 A when only max 5 A is required will lose some resolution, therefore the default setting is for max 6.2 A which is enough for most applications.
+
+The theoretical DAC voltage to current in Amps ratio is -10/13.3 from Volt at the OP amp input and *5 from the 200 mOhms shunt resistor. There is also a 2.5 V offset voltage on the OP amp input. So the total formula is current = (Vin - 2.5 V)*3.75 A/V. Because of component tolerances, these values are never exact. The next paragraph shows how to use calibration to achieve good results.
 
 # Automatic calibration using the Arduino code
 1. Connect the GPA to power supply, Arduino and gradient coil (or dummy load)
