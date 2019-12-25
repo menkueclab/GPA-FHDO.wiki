@@ -57,6 +57,7 @@ The push power op amp is connected in the following fashion:
  
 Capacitor values C44 and C43 need to be adjusted to the inductance of the gradient coils used. For the test setup we used a load with 10 uH inductance and 500 milliohms resistance. The SPICE simulation indicated that a capacitor value of 1 nF is stable with enough margin. The simulated rise-time was about 35 us. 
 
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20schematic.png)
 ![image3](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
 
 The current resistor configuration allows for a maximum current of 6 A. If more current is needed, the Resistors R41 and R44 can be changed to 2 KOhms to allow a max current of 10 A. Setting the range to 10 A when only max 5 A is required will lose some resolution, therefore the default setting is for max 6.2 A which is enough for most applications.
