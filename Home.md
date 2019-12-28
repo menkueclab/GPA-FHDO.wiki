@@ -95,6 +95,13 @@ The Rise-Time and Ripple was measured across the shunt-resistor on the PCB.
 ![image7](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/rise%20time.jpg)
 The test configuration used 1 nF capacitors (C43 and C44), which is very conservative for the 10 uH load and results in a big stability marging. Faster rise times are with 0.1 nF capacitors easily possible. Since 30 us rise times are fast enough for most applications, 1 nF was chosen as standard configuration.
 
+## Temperature Stability Analysis
+
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test.jpg)
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test_without_overtemp.jpg)
+
+## Linearity Analysis
+
 Linearity was evaluated by reading current values from the ADC via SPI while applying a ramp on the DAC (see ramp function in the supplied Arduino sample code). The analysis and image generation was done using [this](https://github.com/menkueclab/GPA-FHDO/blob/master/analyze_linearity.m) Matlab script. 
 
 INL was calculated from the current of DAC value plots by drawing a straight line from the minimum current to the maximum current point and then taking the difference between the straigt line and measured data.
