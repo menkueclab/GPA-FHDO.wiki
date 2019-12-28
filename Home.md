@@ -96,8 +96,12 @@ The Rise-Time and Ripple was measured across the shunt-resistor on the PCB.
 The test configuration used 1 nF capacitors (C43 and C44), which is very conservative for the 10 uH load and results in a big stability marging. Faster rise times are with 0.1 nF capacitors easily possible. Since 30 us rise times are fast enough for most applications, 1 nF was chosen as standard configuration.
 
 ## Temperature Stability Analysis
+Temperature stability analysis was performed by setting the output current to 2 A and then recording the measured current until the power OP amp goes into overtemperature power down. 
 
-![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test.jpg)
+This graph shows the recorded current values including the power down phase
+![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test.jpg) 
+
+This graph shows the recorded current values without the power down phase
 ![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test_without_overtemp.jpg)
 
 ## Linearity Analysis
