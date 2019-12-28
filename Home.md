@@ -84,7 +84,7 @@ Theoretically the DAC value 0x8000 should correspond to 0 A output current. Howe
 Rise-Time: 32 microseconds  
 Linearity (+-2A): INL 12 LSB which equals about 4.5 mA (= 0.075%)  
 Linearity (+-6A): INL 30 LSB which equals about 11.5 mA (= 0.192%)  
-Ripple: none
+Ripple: none  
 Temperature offset error: max. 1 %
 
 Conditions and details:
