@@ -85,6 +85,7 @@ Rise-Time: 32 microseconds
 Linearity (+-2A): INL 12 LSB which equals about 4.5 mA (= 0.075%)  
 Linearity (+-6A): INL 30 LSB which equals about 11.5 mA (= 0.192%)  
 Ripple: none
+Temperature offset error: max. 1 %
 
 Conditions and details:
 Coils used were the top and bottom x-gradients of the tabletop MRI plus their corresponding shields. The coils can be found here. 
@@ -101,7 +102,7 @@ Temperature stability analysis was performed by setting the output current to 2 
 This graph shows the recorded current values including the shutdown phase
 ![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test.jpg) 
 
-This graph shows the recorded current values without the power down phase
+This graph shows the recorded current values without the power down phase. We can observe, that the error over a temperature range from 20 °C to 160 °C is about 1 %.
 ![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/temperature_stability_test_without_overtemp.jpg)
 
 ## Linearity Analysis
