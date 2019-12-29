@@ -100,7 +100,7 @@ Theoretically the DAC value 0x8000 should correspond to 0 A output current. Howe
 | Ripple | none |
 | Temperature offset error | max. 1 % |
   
-## Conditions and details
+## Measurement Conditions
 Coils used were the top and bottom x-gradients of the tabletop MRI plus their corresponding shields. The coils can be found here. 
 The total inductance of this coils were 10 uH, the resistance was 50 milliohms.
 The supply voltage was 15 V, the power supply used was a Rohde and Schwarz HMP4040.
