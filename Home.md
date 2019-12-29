@@ -29,7 +29,7 @@ The connector for the SPI is a standard RJ45 connector. The pinout is:
 
 | Pin        | Color           | Function  |
 | ------------- |:-------------:| :-----:|
-| 1      | white/orange | $1600 |
+| 1      | white/orange | GND |
 | 2      | orange |  VDD |
 | 3 | white/green |    GND |
 | 4 | blue | MCLK |
