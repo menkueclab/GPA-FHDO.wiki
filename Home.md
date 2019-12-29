@@ -1,3 +1,14 @@
+## Table of contents
+[General Overview](#General-Overview)  
+[Function Overview](#Function-Overview)  
+[Connecting the PCB to the power supply](#Connecting-the-PCB-to-the-power-supply) 
+[Connecting the PCB to the via SPI to the microcontroller](#Connecting-the-PCB-to-the-via-SPI-to-the-microcontroller)  
+[Connecting the PCB to the gradient coils](#Connecting-the-PCB-to-the-gradient-coils)  
+[Controlling the DAC and ADC via SPI](#Controlling-the-DAC-and-ADC-via-SPI)  
+[Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
+[Measured Performance](#Measured-Performance)  
+[Maximum Ratings](#Maximum-Ratings) 
+
 # General Overview
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
 The power output stage of this design is based on a [GPA](https://tabletop.martinos.org/index.php/Hardware:GPA) designed by Jason Stockmann and Nicolas Arango. 
