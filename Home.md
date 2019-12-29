@@ -93,7 +93,7 @@ Theoretically the DAC value 0x8000 should correspond to 0 A output current. Howe
 
 # Measured Performance
 | Parameter | Value  |         
-| ------------- |:-------------|
+| :------------- |:-------------|
 |Rise-Time | 32 microseconds |
 | Linearity (+-2A) | INL 12 LSB which equals about 4.5 mA (= 0.075%) |
 | Linearity (+-6A) | INL 30 LSB which equals about 11.5 mA (= 0.192%) |
