@@ -92,7 +92,7 @@ The 33-point calibration for one channel takes currently 3.3 ms, because there i
 Theoretically the DAC value 0x8000 should correspond to 0 A output current. However, due to tolerances of the used compents, this is not 100 % true. There is a routine in the testcode (command 'f') that finds the DAC value that corresponds to 0 A output current. This value will be used in the calibration instead of the 0x8000 base point. The rational behind this is, that the gpa should output as little as possible current if its set to 0 A.
 
 # Measured Performance
-| Parameter        | Value  |         
+| Parameter | Value  |         
 | ------------- |:-------------|
 |Rise-Time | 32 microseconds |
 | Linearity (+-2A) | INL 12 LSB which equals about 4.5 mA (= 0.075%) |
