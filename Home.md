@@ -1,7 +1,7 @@
 ## Table of contents
 [General Overview](#General-Overview)  
 [Function Overview](#Function-Overview)  
-[Connectios](#Connections)  
+[Connections](#Connections)  
 [Controlling the DAC and ADC via SPI](#Controlling-the-DAC-and-ADC-via-SPI)  
 [Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
 [Measured Performance](#Measured-Performance)  
