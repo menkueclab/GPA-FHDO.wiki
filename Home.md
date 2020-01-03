@@ -5,8 +5,8 @@
 [Controlling the DAC and ADC via SPI](#Controlling-the-DAC-and-ADC-via-SPI)  
 [Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
 [Measured Performance](#Measured-Performance)  
-[Maximum Ratings](#Maximum-Ratings) 
-[Parts list](#Parts list)
+[Maximum Ratings](#Maximum-Ratings)  
+[Parts list](#Parts list)  
 
 # General Overview
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
@@ -164,7 +164,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | SPI supply voltage | 2.7 V | 6 V |
 | SPI clock frequency | 100 kHz | 16 MHz |
 
-# Parts list  
+# Parts list
 | quantity | part type | manufacturer part name | digikey part id |
 | ------------- |:-------------| :-------------| :-------------|
 | 1 | 4-channel 16-bit DAC | DAC80504RTER | 296-51043-1-ND |
