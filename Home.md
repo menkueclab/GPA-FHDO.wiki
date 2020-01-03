@@ -1,13 +1,12 @@
 ## Table of contents
 [General Overview](#General-Overview)  
 [Function Overview](#Function-Overview)  
-[Connecting the PCB to the power supply](#Connecting-the-PCB-to-the-power-supply) 
-[Connecting the PCB to the via SPI to the microcontroller](#Connecting-the-PCB-to-the-via-SPI-to-the-microcontroller)  
-[Connecting the PCB to the gradient coils](#Connecting-the-PCB-to-the-gradient-coils)  
+[Connectios](#Connections)  
 [Controlling the DAC and ADC via SPI](#Controlling-the-DAC-and-ADC-via-SPI)  
 [Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
 [Measured Performance](#Measured-Performance)  
 [Maximum Ratings](#Maximum-Ratings) 
+[Parts list](#Parts list)
 
 # General Overview
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
@@ -19,11 +18,13 @@ The power output stage of this design is based on a [GPA](https://tabletop.marti
 The 16-bit DAC80504 DAC controls a differential push-pull Howland current source. The Howland current source uses a 200 milliohms shunt resistor, which is also used to measure the current. The voltage across the shunt resistor is amplified by an INA149 OP amp, which is connected to a 2.5V offset voltage, to enable measuring bidirectional currents. The output of the INA149 is connected to an ADS8684 DAC.
 The calibration is performed by setting the DAC to evenly distributed values over the whole range. The output current is then measured for each of these values. To output a user specific current, first order interpolation from the recorded values is done, to obtain the DAC value for the specific current.
 
-# Connecting the PCB to the power supply
+# Connections
+
+## Connecting the PCB to the power supply
 There are onboard voltage regulators for +12V and +5V. The only devices that use the input supply voltage (VCC) directly are the OPA549 power op amps. They have single supply maximum rating of 60 V. 
 For most applications a VCC of 15 V is enough. However, if faster rise times are necessary or if the coils have a very high resistance, higher voltages might be necessary. It should be noted that a higher supply voltage causes higher heat losses in the power OP amps.
 
-# Connecting the PCB to the via SPI to the microcontroller
+## Connecting the PCB to the via SPI to the microcontroller
 The GPA has a galvanically isolated SPI interface using the ISO7641 from Analog Devices to prevent any ground loops. The ISO7641 has separate power pins for both sides and can operate from 2.7, 3.3 and 5 V logic levels. The maximum supply voltage is 6 V. The maximum SPI speed is 150 Mbps, however the DAC80504 supports a maximum SPI clock of 50 MHz and the ADS8684 supports a maximum SPI clock of 16 MHz.
 The connector for the SPI is a standard RJ45 connector. The pinout is:
 
@@ -44,7 +45,7 @@ We have designed an Arduino shield to allow connecting the Arduino to the GPA vi
 
 ![image2](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/arduino%20shield.jpg)
 
-# Connecting the PCB to the gradient coils (or dummy loads)
+## Connecting the PCB to the gradient coils (or dummy loads)
 The coils or dummy loads should be connected to the GPA with at least AWG 16 wire.
 
 # Controlling the DAC and ADC via SPI
@@ -162,3 +163,17 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | Total Current | 0.2 A| 40 A |
 | SPI supply voltage | 2.7 V | 6 V |
 | SPI clock frequency | 100 kHz | 16 MHz |
+
+# Parts list  
+| quantity | part type | manufacturer part name | digikey part id |
+| ------------- |:-------------| :-------------| :-------------|
+| 1 | 4-channel 16-bit DAC | DAC80504RTER | 296-51043-1-ND |
+| 1 | 4-channel 16-bit ADC | ADS8684IDBTR | 296-39875-1-ND |
+| 1 | SPI isolator | Analog Devices ADUM4150BRIZ | ADUM4150BRIZ-ND |
+| 4 | Heat sink | Aavid 530102B00150G | HS343-ND |
+| 4 | Heat sink clip | Aavid 115000F00000G | 115000F00000G-ND |
+| 4 | Coil connector | Molex 0026013115 | WM13112-ND |
+| 1 | Power supply connector | Molex 0039300100 | WM21355-ND |
+| 4 | Shunt resistor | Yaego RC0805FR-072KL | 311-2.00KCRTR-ND |
+| 4 | Power OP amp | TI OPA549T | OPA549T-ND |
+
