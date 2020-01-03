@@ -164,6 +164,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | SPI supply voltage | 2.7 V | 6 V |
 | SPI clock frequency | 100 kHz | 16 MHz |
 
+
 # Parts list
 | quantity | part type | manufacturer part name | digikey part id |
 | ------------- |:-------------| :-------------| :-------------|
@@ -176,4 +177,5 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 1 | Power supply connector | Molex 0039300100 | WM21355-ND |
 | 4 | Shunt resistor | Yaego RC0805FR-072KL | 311-2.00KCRTR-ND |
 | 4 | Power OP amp | TI OPA549T | OPA549T-ND |
+| 1 | 2.5V reference | TI REF5025AIDR | 296-39165-1-ND |
 
