@@ -6,7 +6,7 @@
 [Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
 [Measured Performance](#Measured-Performance)  
 [Maximum Ratings](#Maximum-Ratings)  
-[Parts list](#Parts list)  
+[Parts list](#Parts-list)  
 
 # General Overview
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
@@ -178,4 +178,6 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Shunt resistor | Yaego RC0805FR-072KL | 311-2.00KCRTR-ND |
 | 4 | Power OP amp | TI OPA549T | OPA549T-ND |
 | 1 | 2.5V reference | TI REF5025AIDR | 296-39165-1-ND |
+| 4 | Differential OP amp | TI INA149AIDR | 296-30028-2-ND |
 
+All other components are standard types.
