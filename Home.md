@@ -12,8 +12,8 @@
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
 The power output stage of this design is based on a [GPA](https://tabletop.martinos.org/index.php/Hardware:GPA) designed by Jason Stockmann and Nicolas Arango. 
 
-![](https://github.com/menkueclab/GPA-FHDO/blob/master/documentation/GPA%20PCB.jpg?raw=true)
-![image1](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/GPA%20PCB.jpg)
+![image1](https://github.com/menkueclab/GPA-FHDO/blob/master/documentation/GPA%20PCB.jpg?raw=true)
+
 
 # Function Overview
 The 16-bit DAC80504 DAC controls a differential push-pull Howland current source. The Howland current source uses a 200 milliohms shunt resistor, which is also used to measure the current. The voltage across the shunt resistor is amplified by an INA149 OP amp, which is connected to a 2.5V offset voltage, to enable measuring bidirectional currents. The output of the INA149 is connected to an ADS8684 DAC.
