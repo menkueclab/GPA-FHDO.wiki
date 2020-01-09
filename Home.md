@@ -179,5 +179,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Power OP amp | TI OPA549T | OPA549T-ND |
 | 1 | 2.5V reference | TI REF5025AIDR | 296-39165-1-ND |
 | 4 | Differential OP amp | TI INA149AIDR | 296-30028-2-ND |
+| 4 | Hex standoff | Hex standoff M4 Nylon 12mm | 36-25522-ND |
+| 4 | Hex nut | Hexagon nut M4 Nylon | 732-12638-ND |
 
 All other components are standard types.
