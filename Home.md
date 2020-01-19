@@ -75,9 +75,9 @@ Capacitor values C44 and C43 need to be adjusted to the inductance of the gradie
 ![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20schematic.png)
 ![image3](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
 
-The current resistor configuration allows for a maximum current of 6 A. If more current is needed, the Resistors R41 and R44 can be changed to 2 KOhms to allow a max current of 10 A. Setting the range to 10 A when only max 5 A is required will lose some resolution, therefore the default setting is for max 6.2 A which is enough for most applications.
-*
-The theoretical DAC voltage [V] to current [A] ratio is -10/13.3 * 5. The factor -10/13.3 comes from the resistors at the OP amp, the factor 5 from the 200 mOhms shunt resistor. There is also a 2.5 V offset voltage on the OP amp input. So the total formula is current = (Vin - 2.5 V)*3.75 A/V. Because of component tolerances, these values are never exact. The next paragraph shows how to use calibration to compensate these inaccuracies.
+The Resistors R41 and R44 can be changed to adapt the current range of the GPA. The default setting, which is 3.3 kOhms, results in max 9.4 A, which is enough for most applications.
+
+Assuming 3.3 kOhms for R41 and R44, the theoretical DAC voltage [V] to current [A] ratio is -10/13.3 * 5. The factor -10/13.3 comes from the resistors at the OP amp, the factor 5 from the 200 mOhms shunt resistor. There is also a 2.5 V offset voltage on the OP amp input. So the total formula is current = (Vin - 2.5 V)*3.75 A/V. Because of component tolerances, these values are never exact. The next paragraph shows how to use calibration to compensate these inaccuracies.
 
 # Choosing the Optimal Power Supply  
 The voltage of the power supply should be selected to be good compromise between heat dissipation on the one side and rise time and maximum reachable current on the other side.  
