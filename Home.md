@@ -3,6 +3,7 @@
 [Function Overview](#Function-Overview)  
 [Connections](#Connections)  
 [Controlling the DAC and ADC via SPI](#Controlling-the-DAC-and-ADC-via-SPI)  
+[Choosing the optimal power supply](#Choosing-the-Optimal-Power-Supply)  
 [Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
 [Measured Performance](#Measured-Performance)  
 [Maximum Ratings](#Maximum-Ratings)  
@@ -77,6 +78,24 @@ Capacitor values C44 and C43 need to be adjusted to the inductance of the gradie
 The current resistor configuration allows for a maximum current of 6 A. If more current is needed, the Resistors R41 and R44 can be changed to 2 KOhms to allow a max current of 10 A. Setting the range to 10 A when only max 5 A is required will lose some resolution, therefore the default setting is for max 6.2 A which is enough for most applications.
 *
 The theoretical DAC voltage [V] to current [A] ratio is -10/13.3 * 5. The factor -10/13.3 comes from the resistors at the OP amp, the factor 5 from the 200 mOhms shunt resistor. There is also a 2.5 V offset voltage on the OP amp input. So the total formula is current = (Vin - 2.5 V)*3.75 A/V. Because of component tolerances, these values are never exact. The next paragraph shows how to use calibration to compensate these inaccuracies.
+
+# Choosing the Optimal Power Supply  
+The voltage of the power supply should be selected to be good compromise between heat dissipation on the one side and rise time and maximum reachable current on the other side.  
+Below are some example calculations given that can be adapted to your concrete situation.  
+
+## Necessary Voltage for a certain Coil Current  
+The voltage drop across the coil can be easily calculated using Ohm's law. However, since the OPA549 need around 5 V head room to VCC and GND, another 10 V should be added to the required voltage. SPICE simulations have shown, that 5 V headroom is not always sufficient to reach maximum current, therefore another 5 V should be added as head room marging.  
+Example: R_coil = 500 mOhms, I_max = 10 A   =>  U_vcc = U_coil + U_head_room + U_head_room_margin = 5 V + 10 V + 5 V = 20 V.  
+
+## Heat Dissipation 
+The heat dissipation is closely related to the U_vss voltage. Since the OPA549 are resistive regulators, the entire voltage drop that is necessary to regulate the current will generate heat P_diss = U_opa * I.  
+Let us examine one scenario with I = 1 A and another scenario with I = 10  A. The supply voltage is 20 V in both cases.  
+
+If I = 1 A, the voltage drop across the coil is U_coil = 1 A * 0.5 Ohms = 0.5 V. Let us assume the push pull configuration of OPA549 positions the coil potential in the middle between U_vcc and GND. The voltage drop across every OPA549 would then be (20 - 1) / 2 = 9.5 V, which causes a heat dissipation of 9.5 * 1 = 9.5 W.  
+
+If I = 10 A, the voltage drop across the coil is U_coil = 10 A * 0.5 Ohms = 5 V. Let us assume the push pull configuration of OPA549 positions the coil potential in the middle between U_vcc and GND. The voltage drop across every OPA549 would then be (20 - 5) / 2 = 7.5 V, which causes a heat dissipation of 7.5 * 10 = 75 W.
+
+
 
 # Automatic calibration using the Arduino code
 1. Connect the GPA to power supply, Arduino and gradient coil (or dummy load)
