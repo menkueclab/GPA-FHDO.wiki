@@ -75,9 +75,12 @@ Capacitor values C44 and C43 need to be adjusted to the inductance of the gradie
 ![](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20schematic.png)
 ![image3](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/spice%20simulation%20result%2010uH%20500mO.png)
 
-The Resistors R41 and R44 can be changed to adapt the current range of the GPA. The default setting, which is 3.3 kOhms, results in max 9.4 A, which is enough for most applications.
+The Resistors R41 and R44 can be changed to adapt the current range of the GPA. 
 
-Assuming 3.3 kOhms for R41 and R44, the theoretical DAC voltage [V] to current [A] ratio is -10/13.3 * 5. The factor -10/13.3 comes from the resistors at the OP amp, the factor 5 from the 200 mOhms shunt resistor. There is also a 2.5 V offset voltage on the OP amp input. So the total formula is current = (Vin - 2.5 V)*3.75 A/V. Because of component tolerances, these values are never exact. The next paragraph shows how to use calibration to compensate these inaccuracies.
+Assuming 3.3 kOhms for R41 and R44, the theoretical DAC voltage [V] to current [A] ratio is -10/13.3 * 5. The factor -10/13.3 comes from the resistors at the OP amp, the factor 5 from the 200 mOhms shunt resistor. There is also a 2.5 V offset voltage on the OP amp input. So the total formula is current = (Vin - 2.5 V)*3.75 A/V. If we assume that the DAC can drive the voltage from 0 V to 5 V, the current range would be -9.375 A to +9.375 A. Since DAC linearity decreases as the output approaches VDD and GND, it is recommended to only use a voltage range from 0.1 V to 4.9 V.
+Because of component tolerances, these values are never exact. The next paragraph shows how to use calibration to compensate these inaccuracies. 
+
+**For the tests below, 10 kOhms was used for R41 and R44, which results in a maximum current of 6.25 A.**
 
 # Choosing the Optimal Power Supply  
 The voltage of the power supply should be selected to be good compromise between heat dissipation on the one side and rise time and maximum reachable current on the other side.  
