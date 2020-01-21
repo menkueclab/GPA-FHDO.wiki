@@ -8,6 +8,7 @@
 [Measured Performance](#Measured-Performance)  
 [Maximum Ratings](#Maximum-Ratings)  
 [Parts list](#Parts-list)  
+[Assembly Instructions](#Assembly-Instructions)  
 
 # General Overview
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
@@ -206,3 +207,11 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Hex nut | Hexagon nut M4 Nylon | 732-12638-ND |
 
 All other components are standard types.
+
+# Assembly Instructions
+1. Assemble the 5 V and 12 V LDOs plus their passive components first and test the result. The device should draw less than 100 mA.  
+2. Assemble the 2.5 V reference voltage. There should be 2.5 V on pin 3 of the SV2 connector.  
+3. Assemble the SPI opto-isolator and its passive components. Connect a SPI master to the device and check if the signals go through the opto-isolator.
+4. Assemble the DAC and its passive components. It can be done with solderpaste and hot air. There should be 2.5 V on pin 1 of the SV2 connector. Connect an Arduino running the supplied test code to the device. Select channel 1 by typin "c1" in the terminal. Set the output current to 0 A by typing "s0" in the terminal. There should be 2.5 V SV1 pin 8. Repeat the test for the other channels.
+5. Assemble the ADC and its passive components.
+6. Assemble the power output stages.
