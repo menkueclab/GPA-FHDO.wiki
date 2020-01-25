@@ -14,7 +14,7 @@
 This Gradient Power Amplifier (GPA) has 4 channels, of which each can drive a current of +- 10 A. The current is controlled via an SPI interface. The GPA has a build in current sensor for each channel that is also controlled via SPI. The information from the current sensor can be used for automatic calibration of the GPA.
 The power output stage of this design is based on a [GPA](https://tabletop.martinos.org/index.php/Hardware:GPA) designed by Jason Stockmann and Nicolas Arango. 
 
-![image1](https://github.com/menkueclab/GPA-FHDO/blob/master/documentation/GPA%20PCB.jpg?raw=true)
+![image1](https://github.com/menkueclab/GPA-FHDO/blob/master/documentation/GPA%20PCB%201.2.jpg?raw=true)
 
 
 # Function Overview
