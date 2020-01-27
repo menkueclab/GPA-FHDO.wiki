@@ -199,7 +199,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Heat sink clip | Aavid 115000F00000G | 115000F00000G-ND |
 | 4 | Coil connector | Molex 0026013115 | WM13112-ND |
 | 1 | Power supply connector | Molex 0039300100 | WM21355-ND |
-| 4 | Shunt resistor | Yaego RC0805FR-072KL | 311-2.00KCRTR-ND |
+| 4 | Shunt resistor | PWR163S-25-R200FE | PWR163S-25-R200FECT-ND |
 | 4 | Power OP amp | TI OPA549T | OPA549T-ND |
 | 1 | 2.5V reference | TI REF5025AIDR | 296-39165-1-ND |
 | 4 | Differential OP amp | TI INA149AIDR | 296-30028-2-ND |
