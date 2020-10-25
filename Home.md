@@ -32,7 +32,6 @@ The GPA has a galvanically isolated SPI interface using the ISO7641 from Analog 
 The connector for the SPI is a standard RJ45 connector. The pinout is:
 
 | Pin        | Color           | Function  |
-| ------------- |:-------------:| :-----:|
 | 1      | white/orange | GND |
 | 2      | orange |  VDD |
 | 3 | white/green |    GND |
