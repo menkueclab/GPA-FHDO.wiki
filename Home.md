@@ -42,7 +42,7 @@ The connector for the SPI is a standard RJ45 connector. The pinout is:
 | 8 | brown | MI |
 
 The abbreviations are: MI (master in), MO (master out), MCLK (master clock), _MSS (chip select).
-_MSS activates the DAC, _MSS low activates the ADC.
+_MSS low activates the DAC, _MSS high activates the ADC.
 We have designed an Arduino shield to allow connecting the Arduino to the GPA via a standard network cable.
 
 ![image2](https://raw.githubusercontent.com/menkueclab/GPA-FHDO/master/documentation/arduino%20shield.jpg)
