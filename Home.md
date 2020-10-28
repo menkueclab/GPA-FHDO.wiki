@@ -199,6 +199,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Coil connector | Molex 0026013115 | WM13112-ND |
 | 4 | Coil connector plug | Molex 0039012040 | WM3701-ND |
 | 1 | Power supply connector | Molex 0039300100 | WM21355-ND |
+| 1 | Power supply connector plug | Molex 0039012100 | WM3704-ND |
 | 4 | Shunt resistor | PWR163S-25-R200FE | PWR163S-25-R200FECT-ND |
 | 8 | Power OP amp | TI OPA549T | OPA549T-ND |
 | 1 | 2.5V reference | TI REF5025AIDR | 296-39165-1-ND |
