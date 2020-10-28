@@ -181,7 +181,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 # Maximum ratings
 | value | minimum | maximum |
 | ------------- |:-------------| :-------------|
-| VCC | 12 V | 60 V |
+| VCC | 12 V | 25 V |
 | Single Gradient Current | - 10 A | 10 A |
 | Total Current | 0.2 A| 40 A |
 | SPI supply voltage | 2.7 V | 6 V |
