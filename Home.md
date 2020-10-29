@@ -208,6 +208,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 1 | Inverter | MC74HC1G04DTT1G | MC74HC1G04DTT1GOSCT-ND |
 | 3 | Elko | UCD1V101MCL6GS | 493-6420-1-ND |
 | 4 | Tantal Elko | T495C226K025ATE275| 399-18831-1-ND |
+| 50 | Capacitor 10 uF | GRM21BR6YA106ME43L| 490-10515-1-ND |
 | 4 | Hex standoff | Hex standoff M4 Nylon 12mm | 36-25522-ND |
 | 4 | Hex nut | Hexagon nut M4 Nylon | 732-12638-ND |
 
