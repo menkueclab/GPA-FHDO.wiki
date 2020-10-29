@@ -198,7 +198,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Heat sink clip | Aavid 115000F00000G | 115000F00000G-ND |
 | 4 | Coil connector | Molex 0026013115 | WM13112-ND |
 | 4 | Coil connector plug | Molex 0039012040 | WM3701-ND |
-| 1 | Power supply connector | Molex 0039300100 | WM21355-ND |
+| 1 | Power supply connector | Molex 0039301102 | WM21367-ND |
 | 1 | Power supply connector plug | Molex 0039012100 | WM3704-ND |
 | 16 | Contact pins | Molex 0039000047| WM2503-ND |
 | 2 | RJ45 connector | 54602-908LF| 609-1046-ND |
@@ -216,6 +216,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 Alternatives
 | quantity | part type | manufacturer part name | digikey part id |
 | ------------- |:-------------| :-------------| :-------------|
+| 1 | Power supply connector | Molex 0039300100 | WM21355-ND |
 | 4 | Coil connector | Molex 0039300040| WM21352-ND |
 | 4 | Coil connector plug | 0039012045 | WM23701-ND |
 | 16 | Contact pins | 0457503111 | WM3281CT-ND |
