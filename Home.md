@@ -214,6 +214,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 4 | Hex nut | Hexagon nut M4 Nylon | 732-12638-ND |
 
 Alternatives
+| quantity | part type | manufacturer part name | digikey part id |
 | ------------- |:-------------| :-------------| :-------------|
 | 4 | Coil connector | Molex 0039300040| WM21352-ND |
 | 4 | Coil connector plug | 0039012045 | WM23701-ND |
