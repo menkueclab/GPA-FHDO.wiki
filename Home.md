@@ -195,7 +195,7 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | 1 | 4-channel 16-bit ADC | ADS8684IDBTR | 296-39875-1-ND |
 | 1 | SPI isolator | Analog Devices ADUM4150BRIZ | ADUM4150BRIZ-ND |
 | 1 | LDO 5V TO220 | L7805CV | 497-1443-5-ND |
-| 1 | LDO 12V SOIC12 | x | x |
+| 1 | LDO 12V SOIC12 | L78L12ABD-TR | 497-7767-1-ND |
 | 4 | Heat sink | Aavid 530102B00150G | HS343-ND |
 | 4 | Heat sink clip | Aavid 115000F00000G | 115000F00000G-ND |
 | 4 | Coil connector | Molex 0026013115 | WM13112-ND |
