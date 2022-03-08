@@ -187,8 +187,10 @@ Calibration was performed over 33 points using first order lagrangian polynomial
 | SPI supply voltage | 2.7 V | 6 V |
 | SPI clock frequency | 100 kHz | 16 MHz |
 
+# Parts list (Version 1.3)
+Instead of the DAC80504RTER, the DAC80508RTER can also be used.
 
-# Parts list
+# Parts list (Version 1.2)
 | quantity | part type | manufacturer part name | digikey part id |
 | ------------- |:-------------| :-------------| :-------------|
 | 1 | 4-channel 16-bit DAC | DAC80504RTER | 296-51043-1-ND |
