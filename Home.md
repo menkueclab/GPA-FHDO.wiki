@@ -7,7 +7,7 @@
 [Automatic calibration using the Arduino code](#Automatic-calibration-using-the-Arduino-code)  
 [Measured Performance](#Measured-Performance)  
 [Maximum Ratings](#Maximum-Ratings)  
-[Parts list](#Parts-list)  
+[Parts list](#Parts-list-(Version-1.3))  
 [Assembly Instructions](#Assembly-Instructions)  
 
 # General Overview
